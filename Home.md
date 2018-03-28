@@ -36,7 +36,7 @@ This can be taken into different use cases to whether use it per single user and
 
 
 ## Flow
-![](docs/iot-blockchain.png) 
+![](https://raw.githubusercontent.com/hovig/Using-IOT-toProcess-BlockchainAnalytics/master/docs/iot-blockchain.png) 
 
 ## Architecture
 **_IMPORTANT_: For more detailed step-by-step instructions, please make sure you visit the README.md page on the [Github repo](https://github.com/IBM/Using-IOT-toProcess-BlockchainAnalytics/blob/master/README.md).**
@@ -47,11 +47,11 @@ Click your app's URL to open your Node-Red editor. Copy in there all the content
 
 Blockchain Network will pass the blocks where all the information will be taken and be saved to be used for analytics and display the values on the Node-Red dashboard as seen in the above image.
 
-* Make sure to have Cloudant database service available and binded to your Bluemix/IBM Cloud app instance.
+1- Make sure to have Cloudant database service available and binded to your Bluemix/IBM Cloud app instance.
 
-* Make sure also to have a Watson IoT Platform created and binded as a service too.
+2- Make sure also to have a Watson IoT Platform created and binded as a service too.
 
-* Dashboard needs to be created in the Node-Red if it's not taken care of by the code import.
+3- Dashboard needs to be created in the Node-Red if it's not taken care of by the code import.
 
 > Make sure you can see the Internet of Things Platform and Cloudant services available in your Bluemix: `Dashboard -> Connections`.
 
@@ -64,13 +64,6 @@ Blockchain Network will pass the blocks where all the information will be taken 
 * [IBM Cloud Functions](https://console.bluemix.net/docs/openwhisk/index.html#getting-started-with-cloud-functions)
 * [Node-RED](https://console.bluemix.net/docs/openwhisk/index.html#getting-started-with-cloud-functions)
 
-**Featured technologies**
-
-* IBM IoT Platform 
-* Node-Red
-* Javascript
-* IBM Cloud Functions (serverless)
-* Watson Visual Recognition
 
 ## Blog post
 For better viewing and understanding with the transactions happening within Blockchain, without having to access the hyperledger network, this IoT app example targets this requirement for the first time. [Our application setup in this tutorial will do that](https://github.com/IBM/Using-IOT-toProcess-BlockchainAnalytics). 
