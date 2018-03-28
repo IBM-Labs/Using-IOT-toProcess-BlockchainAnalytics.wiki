@@ -56,13 +56,15 @@ Blockchain Network will pass the blocks where all the information will be taken 
 > Make sure you can see the Internet of Things Platform and Cloudant services available in your Bluemix: `Dashboard -> Connections`.
 
 
-**Included components**
+##Included components
 
 * [IBM Bluemix](https://bluemix.net)
 * [Internet of Things Platform](https://internetofthings.ibmcloud.com/#/)
 * [Cloudant DB](https://www.ibm.com/analytics/us/en/technology/cloud-data-services/cloudant/)
 * [IBM Cloud Functions](https://console.bluemix.net/docs/openwhisk/index.html#getting-started-with-cloud-functions)
 * [Node-RED](https://console.bluemix.net/docs/openwhisk/index.html#getting-started-with-cloud-functions)
+
+##Technology
 * [Blockchain](https://developer.ibm.com/code/technologies/blockchain/)
 * [Hyperledger Fabric V1.0](https://www.hyperledger.org/projects/fabric?cm_mc_uid=56476701007714999647300&cm_mc_sid_50200000=1501558767)
 
