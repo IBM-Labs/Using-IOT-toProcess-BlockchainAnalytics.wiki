@@ -1,6 +1,6 @@
 Welcome to the Using-IOT-toProcess-BlockchainAnalytics wiki!
 ## Short Name
-IoT receiving blocks from Blockchain and run Analytics
+IoT receiving blocks from Blockchain and 
 
 ## Short Description
 Build an IoT project with Watson IoT Platform and Node-RED to organize users and do analytics on blocks coming from Blockchain
