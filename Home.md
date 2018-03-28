@@ -63,7 +63,8 @@ Blockchain Network will pass the blocks where all the information will be taken 
 * [Cloudant DB](https://www.ibm.com/analytics/us/en/technology/cloud-data-services/cloudant/)
 * [IBM Cloud Functions](https://console.bluemix.net/docs/openwhisk/index.html#getting-started-with-cloud-functions)
 * [Node-RED](https://console.bluemix.net/docs/openwhisk/index.html#getting-started-with-cloud-functions)
-
+* [Blockchain](https://developer.ibm.com/code/technologies/blockchain/)
+* [Hyperledger Fabric V1.0](https://www.hyperledger.org/projects/fabric?cm_mc_uid=56476701007714999647300&cm_mc_sid_50200000=1501558767)
 
 ## Blog post
 For better viewing and understanding with the transactions happening within Blockchain, without having to access the hyperledger network, this IoT app example targets this requirement for the first time. [Our application setup in this tutorial will do that](https://github.com/IBM/Using-IOT-toProcess-BlockchainAnalytics). 
