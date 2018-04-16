@@ -23,7 +23,7 @@ This IoT app will insert incoming values from Blockchain into the Cloudant datab
 * Live demo - [https://think-iot-processor.mybluemix.net/ui/#/0](https://think-iot-processor.mybluemix.net/ui/#/0)
 
 ## Video
-* Watch video 
+* Watch video - [https://youtu.be/qI3a5QU0iys](https://youtu.be/qI3a5QU0iys)
 
 ## Overview
 For better viewing and understanding with the transactions happening within Blockchain, without having to access the hyperledger network, this IoT app example targets this requirement for the first time. [Our application setup in this tutorial will do that](https://github.com/IBM/Using-IOT-toProcess-BlockchainAnalytics). 
