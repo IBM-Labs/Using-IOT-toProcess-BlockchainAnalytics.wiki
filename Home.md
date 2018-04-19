@@ -69,13 +69,15 @@ Blockchain Network will pass the blocks where all the information will be taken 
 * [Hyperledger Fabric V1.0](https://www.hyperledger.org/projects/fabric?cm_mc_uid=56476701007714999647300&cm_mc_sid_50200000=1501558767)
 
 ## Blog post
-For better viewing and understanding with the transactions happening within Blockchain, without having to access the hyperledger network, this IoT app example targets this requirement for the first time. [Our application setup in this tutorial will do that](https://github.com/IBM/Using-IOT-toProcess-BlockchainAnalytics). 
+Want to combine IoT with Blcockchain? IBM gives you that experience to design an interactive app that will work as a plug-in to the an already set up Blockchain Hyperledger Network. This app will receive the incoming blocks from the blockchain and set device IDs on Watson IoT Platform, also store its data for each user and perform the data analysis. [Check the Tutorial](https://github.com/IBM/Using-IOT-toProcess-BlockchainAnalytics). 
 
-The IoT app plays the role of organizing the users, list them for different use purposes and receives values from the transactions for analytical displays and track transactions processed into a graph.
+The IoT app plays the role of organizing the users, list them for different use purposes and receives values from the transactions for analytical displays on a dashboard on the platform itself with other multiple great panels to get more information about each device, device total count, value display and real-time graph.
 
-IoT is taking into consideration the new users, then registers them as devices. It takes the generated values, in this example it can be the steps and fitcoins, to do an overall counts of these values and transactions.
+Besides what Node-RED is doing from storing information on Cloudant database and communicating with IoT Platform, it is also providing an UI where the blockchain transactions, fitcoins, steps and other analytic displays are listed on there based on our pattern.
 
-This can be taken into different use cases to whether use it per single user and run its analytics or an overall analytics as we did in this project.
+Happy IoT-Blockchain coding. Let us know what you think, comment, contribute or open issues for more interactions.  
+
+
 
 
 
